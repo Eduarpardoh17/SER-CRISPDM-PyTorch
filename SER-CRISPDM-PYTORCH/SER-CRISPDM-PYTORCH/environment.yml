@@ -1,0 +1,22 @@
+
+name: ser
+channels: [conda-forge, pytorch]
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - torchaudio
+  - cudatoolkit
+  - librosa
+  - numpy
+  - scikit-learn
+  - matplotlib
+  - pyyaml
+  - tqdm
+  - pandas
+  - pip
+  - pip:
+      - pytest
+      - ruff
+      - black
+      - nbformat

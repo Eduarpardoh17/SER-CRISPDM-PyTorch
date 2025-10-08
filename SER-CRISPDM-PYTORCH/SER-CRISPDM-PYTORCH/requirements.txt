@@ -1,0 +1,15 @@
+
+torch
+torchvision
+torchaudio
+librosa
+numpy
+scikit-learn
+matplotlib
+pyyaml
+tqdm
+pandas
+pytest
+ruff
+black
+nbformat
